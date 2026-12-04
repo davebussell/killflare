@@ -5,3 +5,8 @@
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), payment=()
+
+# Everything in /_astro/ (styles, scripts, fonts, photos) carries a fingerprint of its content in its name,
+# so browsers may keep it for a year. A changed file gets a new name.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
