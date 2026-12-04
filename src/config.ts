@@ -15,11 +15,12 @@ export const CONTACT_EMAIL = 'contact@killflare.com';
  *
  * US tag is live (Associates Central, Sep 11 2026). Amazon.ca is a SEPARATE
  * program needing its own application and its own ID — until AMAZON_TAG_CA is
- * filled, amazon.ca links render untagged and earn nothing. Never put the US
+ * filled, amazon.ca links render untagged and earn nothing. Set 2026-12-04 from
+ * Associates Central (amazon.ca, account dave@clickshift.ca): clickshift05-20. Never put the US
  * tag on a .ca link; it earns nothing and misreports.
  */
 export const AMAZON_TAG_US: string | null = 'killflare-20';
-export const AMAZON_TAG_CA: string | null = null;
+export const AMAZON_TAG_CA: string | null = 'clickshift05-20';
 
 /** True once at least one Associates tag is live. */
 export const HAS_AFFILIATE_TAGS = Boolean(AMAZON_TAG_US || AMAZON_TAG_CA);
