@@ -1,0 +1,7 @@
+# Security headers for every page (2026-12-03 portfolio audit: none were sent).
+# No Content-Security-Policy yet: the Netlify-injected GA4 and Clarity snippets need an allow-list tested first.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), payment=()
