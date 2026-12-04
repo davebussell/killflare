@@ -43,7 +43,7 @@ const active = (href: string) =>
     text-decoration: none; color: var(--char-ink-2); padding-block: 0.25rem; border-bottom: 2px solid transparent;
   }
   .hdr__nav a:hover, .hdr__nav a[aria-current='page'] { color: var(--char-ink); border-bottom-color: var(--ember); }
-  .hdr__strip { background: var(--ember); color: #fff; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.03em; padding-block: 0.4rem; }
+  .hdr__strip { background: #c23e0b; color: #fff; /* white on --ember was 4.37:1; this is 5.27:1 (WCAG 1.4.3, 2026-12-03), in both themes */ font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.03em; padding-block: 0.4rem; }
   .hdr__strip a { color: inherit; }
   @media (max-width: 560px) { .hdr__nav a { font-size: 0.92rem; } }
   @media (max-width: 620px) {

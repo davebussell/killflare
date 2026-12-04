@@ -4,15 +4,18 @@
   --surface: #f8f9f7;
   --ink: #1a1d1b;
   --ink-2: #4a4f4c;
-  --ink-3: #7a807c;
+  --ink-3: #5c625e;  /* was #7a807c: 3.2–3.8:1 on the light grounds; 4.9–5.9:1 now (WCAG 1.4.3, 2026-12-03) */
   --line: #c9cec9;
   --ember: #d8460d;
   --ember-ink: #ffffff;
+  /* Orange used as TEXT on the light grounds: --ember is 3.4–4.1:1 there, this is 5.0–6.0:1 (2026-12-03). Fills keep --ember. */
+  --ember-text: #ad3709;
   --moss: #4f6d3a;
   --hunter: #355e3b;
   --water: #1e6e77;
   --amber: #e8a21a;
   --amber-bg: #fbf1d6;
+  --amber-text: #7f5500;  /* amber as TEXT on the light grounds (--amber is 1.9:1 there), 2026-12-03 */
   --char: #1a1d1b;
   --char-ink: #edefec;
   --char-ink-2: #a9b0ab;
@@ -36,11 +39,13 @@
     --ink-3: #848b86;
     --line: #363c39;
     --ember: #f0602a;
+    --ember-text: #f0602a;
     --moss: #7ea061;
     --hunter: #86b58c;
     --water: #4aa3ad;
     --amber: #f0b23a;
     --amber-bg: #3a2e12;
+    --amber-text: #f0b23a;
     --char: #0e100f;
     --char-ink: #eceeeb;
     --char-ink-2: #98a09b;
@@ -55,11 +60,13 @@
   --ink-3: #848b86;
   --line: #363c39;
   --ember: #f0602a;
+  --ember-text: #f0602a;
   --moss: #7ea061;
   --hunter: #86b58c;
   --water: #4aa3ad;
   --amber: #f0b23a;
   --amber-bg: #3a2e12;
+  --amber-text: #f0b23a;
   --char: #0e100f;
   --char-ink: #eceeeb;
   --char-ink-2: #98a09b;
@@ -105,10 +112,12 @@ p + p { margin-top: 1em; }
   letter-spacing: 0.12em;
   color: var(--ink-3);
 }
-.eyebrow--ember { color: var(--ember); }
+.eyebrow--ember { color: var(--ember-text); }
+/* On the charcoal bands (header, footer, the homepage contractor band) the bright orange is the readable one. */
+.hdr .eyebrow--ember, .ftr .eyebrow--ember, .cband .eyebrow--ember { color: #f0602a; } /* 4.9:1 on --char; --ember is 3.9:1 there */
 .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
 
-.zone-structure { --zone: var(--ember); }
+.zone-structure { --zone: var(--ember); --zone-text: var(--ember-text); } /* --zone-text: the zone colour when it is small text */
 .zone-yard { --zone: var(--moss); }
 .zone-people { --zone: var(--water); }
 
@@ -124,7 +133,7 @@ p + p { margin-top: 1em; }
   transition: background 0.15s, color 0.15s;
 }
 .btn:hover { background: var(--ink); color: var(--bg); }
-.btn--ember { background: var(--ember); border-color: var(--ember); color: #fff; }
+.btn--ember { background: #c23e0b; border-color: #c23e0b; color: #fff; } /* white on --ember was 4.37:1 (light) and 3.4:1 (dark); 5.27:1 both (2026-12-03) */
 .btn--ember:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 .btn--ghost { border-color: var(--line); color: var(--ink-2); }
 
@@ -150,9 +159,13 @@ p + p { margin-top: 1em; }
 .prose h3 { margin: 1.75rem 0 0.5rem; }
 .prose ul { padding-left: 1.2rem; margin: 0.75rem 0; }
 .prose li + li { margin-top: 0.45rem; }
-.prose a { color: var(--ember); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.prose a { color: var(--ember-text); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
 .table-wrap { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 th, td { text-align: left; padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-3); font-weight: 500; }
+
+/* Skip link: off-screen until a keyboard user tabs to it (WCAG 2.4.1, 2026-12-03 audit). */
+.skip { position: absolute; left: 12px; top: -48px; z-index: 100; background: var(--char, #1b1b1b); color: #fff; padding: 10px 16px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.skip:focus { top: 10px; color: #fff; }

@@ -25,7 +25,7 @@ const regions = p.region.map((r: string) => (r === 'CA' ? '🇨🇦' : '🇺🇸
   .pc > :not(:first-child) { padding-inline: 1.25rem; }
   .pc__top { margin-top: 0.9rem; }
   .pc__top { display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; }
-  .pc__pick { font-family: var(--mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--zone); font-weight: 500; }
+  .pc__pick { font-family: var(--mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--zone-text, var(--zone)); font-weight: 500; }
   .pc__price { font-size: 0.8rem; color: var(--ink-3); letter-spacing: 0.15em; }
   .pc__name { font-size: 1.2rem; line-height: 1.2; }
   .pc__brand { font-size: 0.75rem; color: var(--ink-3); }

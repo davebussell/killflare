@@ -66,7 +66,7 @@ const jsonLd = graph(
       <div class="grid grid--3">
         {cats.map((c: any, i: number) => (
           <a href={`/categories/${c.slug}/`} class={`card pcard zone-${c.zone}`}>
-            <span class="pcard__n mono">{String(i + 1).padStart(2, '0')}</span>
+            <span class="pcard__n mono" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
             <span class="pcard__icon"><CatIcon name={c.icon} size={26} /></span>
             <h3>{c.name}</h3>
             <p>{c.tagline}</p>
@@ -110,8 +110,8 @@ const jsonLd = graph(
 </Base>
 <style>
   .reg { padding-block: clamp(2rem, 5vw, 3.5rem) 1rem; --rk: var(--ink-3); }
-  .reg.risk-extreme { --rk: var(--ember); }
-  .reg.risk-high { --rk: var(--amber); }
+  .reg.risk-extreme { --rk: var(--ember-text); }
+  .reg.risk-high { --rk: var(--amber-text); }
   .reg.risk-moderate { --rk: var(--moss); }
   .reg.risk-low { --rk: var(--water); }
   .reg.risk-very-low { --rk: var(--ink-3); }
@@ -125,7 +125,7 @@ const jsonLd = graph(
   .reg__facts div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.75rem; padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
   .reg__facts dt { color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.06em; }
   .reg__facts dd { margin: 0; color: var(--ink); }
-  .reg__facts a { color: var(--ember); }
+  .reg__facts a { color: var(--ember-text); }
   .reg__body { display: grid; grid-template-columns: 220px 1fr; gap: 3rem; margin-top: 2rem; align-items: start; }
   .toc { position: sticky; top: 1rem; }
   .toc ol { margin: 0.5rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.4rem; font-size: 0.88rem; }
@@ -134,7 +134,7 @@ const jsonLd = graph(
   .reg__prose section + section { margin-top: 0.5rem; }
 
   .pcard { padding: 1.1rem 1.25rem; gap: 0.4rem; border-top: 4px solid var(--zone); position: relative; }
-  .pcard__n { position: absolute; right: 1rem; top: 0.9rem; font-size: 1.15rem; font-family: var(--display); font-weight: 700; color: var(--zone); opacity: 0.35; }
+  .pcard__n { position: absolute; right: 1rem; top: 0.9rem; font-size: 1.15rem; font-family: var(--display); font-weight: 700; color: var(--zone-text, var(--zone)); opacity: 1; } /* was 0.35: 1.6:1 against the 4.5:1 this size needs */
   .pcard__icon { color: var(--zone); }
   .pcard h3 { font-size: 1.12rem; }
   .pcard p { font-size: 0.92rem; color: var(--ink-2); }
@@ -145,7 +145,7 @@ const jsonLd = graph(
   .progs a:hover { color: var(--rk); }
   .progs p { font-size: 0.92rem; color: var(--ink-2); margin-top: 0.25rem; }
   .progs__more { margin-top: 1rem; font-size: 0.95rem; color: var(--ink-2); }
-  .progs__more a { color: var(--ember); }
+  .progs__more a { color: var(--ember-text); }
   .muted { color: var(--ink-3); }
 
   .aoffer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--hunter); padding: 1.1rem 1.25rem; }
@@ -154,7 +154,7 @@ const jsonLd = graph(
   .reglist { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.4rem 1.5rem; }
   .reglist a { text-decoration: none; font-size: 0.95rem; display: flex; gap: 0.6rem; }
   .reglist .mono { color: var(--ink-3); font-size: 0.78rem; min-width: 2rem; }
-  .reglist a:hover { color: var(--ember); }
+  .reglist a:hover { color: var(--ember-text); }
 
   @media (max-width: 900px) { .reg__head { grid-template-columns: 1fr; } .reg__body { grid-template-columns: 1fr; } .toc { position: static; } }
   @media (max-width: 480px) { .reg__facts div { grid-template-columns: 1fr; gap: 0.15rem; } }
