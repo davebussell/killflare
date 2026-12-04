@@ -21,3 +21,20 @@ Portfolio-wide rules and the registry of every site live in `davebussell/portfol
 ## Standards
 - Check every change at 375px and at 1280px+ before saying done.
 - Keep the SEO basics (title, description, canonical, Open Graph, sitemap, `robots.txt`) intact.
+
+## State (2026-12-04)
+- **Fonts and icons (merged to `main` on 2026-12-04 from branch `perf/fonts-and-favicon`, by pull request).** The Google Fonts
+  stylesheet is gone from `Base.astro`. The same woff2 files Google served for Inter and IBM Plex Mono are in `src/assets/fonts/`,
+  with their `@font-face` rules in `src/styles/fonts.css`; the build fingerprints them into `/_astro/` and the Inter latin file is
+  preloaded. `public/favicon.ico` (16, 32 and 48 px) and `public/apple-touch-icon.png` are drawn from `favicon.svg`: requests for
+  `/favicon.ico` failed 1,168 times in the seven days to December 3.
+- **`public/_headers` has two rules:** the security headers from the December 3 audit (every page), and `/_astro/*` cached for a
+  year (`immutable`; every file there has a content hash in its name). The site has no `netlify.toml`.
+- **Checked:** `npm run build` clean (179 pages); full-page screenshots of the home page, contractors, products, regions, guides,
+  start here and about at 375 and 1280 px are pixel-identical before and after; no page requests `fonts.googleapis.com` or
+  `fonts.gstatic.com`.
+- **`live-data` is not a work branch. Never delete it.** The live map and the product photos read it in the browser. It was deleted
+  in the December 3 branch cleanup, so the map fell back to the copy baked into the last build until
+  `.github/workflows/refresh-live-data.yml` ran again and re-created it (December 4, 3:52 AM Eastern). That workflow is scheduled
+  every 30 minutes, but GitHub has been starting it about once a day. To bring the branch back by hand: Actions → Refresh live
+  data → Run workflow.
