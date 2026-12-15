@@ -38,3 +38,10 @@ Portfolio-wide rules and the registry of every site live in `davebussell/portfol
   `.github/workflows/refresh-live-data.yml` ran again and re-created it (December 4, 3:52 AM Eastern). That workflow is scheduled
   every 30 minutes, but GitHub has been starting it about once a day. To bring the branch back by hand: Actions → Refresh live
   data → Run workflow.
+
+## Form test and home call to action (2026-12-15)
+- Board review: clicks tripled but no form entry since Nov 3. Of 3 entries ever, 1 was real (a contractor, Nov 3); 2 were tests.
+- Test entry on `contractor-listing` (Dec 15, 03:52 UTC): POST answered 200 and `last_submission_at` moved, but the verified count stayed at 2 and
+  no email came, so Netlify most likely filed it as spam. The Oct 22 test did reach Gmail. Netlify logs show no other real POSTs in the last 7 days.
+- Home hero buttons changed to "Find a verified contractor" (primary) and "What to fix first"; the contractor band gained a "Get your company
+  listed for free" link to `/contractors/#get-listed` (the listing block's new id). Copy only.

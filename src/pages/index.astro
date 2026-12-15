@@ -28,8 +28,8 @@ const recentGuides = guides.slice(-6).reverse();
         <h1>Most fire losses are decided before the fire starts.<br /><span class="hero__accent">Protect your Legacy</span></h1>
         <p class="hero__lede">Killflare explains fire protection in plain language: which products and systems work, what your building code requires, what they cost to buy and to keep compliant, where they are actually sold, and which contractors install and service them.</p>
         <div class="hero__cta">
-          <a href="/start-here/" class="btn btn--ember">Where to start</a>
-          <a href="/contractors/" class="btn">Find a contractor</a>
+          <a href="/contractors/" class="btn btn--ember">Find a verified contractor</a>
+          <a href="/start-here/" class="btn">What to fix first</a>
         </div>
       </div>
     </div>
@@ -89,6 +89,7 @@ const recentGuides = guides.slice(-6).reverse();
           <h2>The right trade for the job</h2>
           <p>{services.length} types of fire protection contractor, what each one does, the licences to check and the inspections the code sets, with {companies.length} companies verified across {regionCount} provinces and states.</p>
           <a href="/contractors/" class="btn btn--ember">Find a contractor</a>
+          <p>Do you install or service fire protection? <a href="/contractors/#get-listed">Get your company listed for free →</a></p>
         </div>
         <ul class="cband__svc">
           {services.map((s) => <li><a href={`/contractors/${s.key}/`}>{s.name}</a></li>)}
