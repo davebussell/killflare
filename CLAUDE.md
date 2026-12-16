@@ -17,6 +17,7 @@ Portfolio-wide rules and the registry of every site live in `davebussell/portfol
   bundle) plus the product-note edits that an upload deploy had put live at 02:09 UTC (`32717b2`, taken from that deploy's source zip).
 - Netlify Forms: `contractor-listing` (on `/contractors/`). `installer-listing` and `alert-details` belong to retired pages.
 - Analytics: Netlify snippet injection adds GA4 and Clarity. Never put the tags in the source.
+- 2026-12-15: added /llms.txt (deploy `6b21d9ebc501efb62a828ffb` from `ac04442`).
 
 ## Standards
 - Check every change at 375px and at 1280px+ before saying done.
