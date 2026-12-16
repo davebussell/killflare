@@ -1,0 +1,68 @@
+# Killflare
+
+> Independent guides to fire protection for homes and businesses in Canada and the United States: what to buy, what to have installed, what the codes require, and who does the work.
+
+Killflare explains each fire protection product and system in plain language: what it does, what the codes require, what it costs to buy and to keep compliant, where it is actually bought, and who installs and services it. Guides state their sources and give costs as dated planning ranges in both currencies. Contractor listings are checked against each company's own website and record when and what was checked; a listing is not an endorsement. Codes vary by province, state and city, and the local fire authority decides what a building needs. The live map shows raw satellite detections from the last 24 hours, not official warnings. Killflare is reader-supported: some links are affiliate links to Amazon and other retailers, and it does not sell products or accept payment for product placement or contractor listings. Nothing on the site is emergency guidance or engineering advice; in a fire, get out and call 911. Corrections, product suggestions, contractor listings and questions: contact@killflare.com.
+
+## Start here
+- [Where to start](https://killflare.com/start-here/): three priority lists, for homes, for businesses and buildings, and for wildfire-exposed properties, ranked by what protects people and property most per dollar and per hour
+- [All products and systems](https://killflare.com/categories/): every product and system Killflare covers, with how it works, what the code says, what it costs over five years and where it is bought
+
+## Home
+- [Fire protection for your home](https://killflare.com/home-safety/): smoke, heat and CO alarms, extinguishers, residential sprinklers, monitoring, rural water supply, and the everyday causes of house fires
+- [Smoke & Carbon Monoxide Alarms](https://killflare.com/categories/smoke-and-co-alarms/): what to buy, what the code requires and where it is bought
+- [Home Extinguishers](https://killflare.com/categories/fire-extinguishers/): the right extinguisher in the right room, and an honest look at the gadgets sold beside it
+- [Residential Fire Sprinklers](https://killflare.com/categories/residential-sprinklers/): sprinklers for the fire that starts inside, not the one outside
+- [Kitchen Fire Safety](https://killflare.com/categories/kitchen-fire-safety/): where most home fires start, and what to buy for it
+- [Heating, Woodstoves & Chimneys](https://killflare.com/categories/heating-and-chimney/): creosote, clearances and chimney inspection
+
+## Business
+- [Fire protection for businesses and buildings](https://killflare.com/business/): what each commercial system does, which code asks for it, how it is bought and what it costs to keep compliant
+- [Commercial Sprinkler Systems](https://killflare.com/categories/commercial-sprinklers/): the system that does most of the work in a commercial fire
+- [Commercial Kitchen Fire Suppression](https://killflare.com/categories/commercial-kitchen-suppression/): required over grease-producing cooking, and only as good as its last six-month service
+- [Commercial Fire Alarm & Detection](https://killflare.com/categories/commercial-fire-alarm/): the panel, the devices on the ceiling, and the line out to the monitoring station
+- [Portable Extinguishers for Business](https://killflare.com/categories/business-extinguishers/): required in almost every workplace, and specific to what can burn there
+- [Battery & EV Fire Safety](https://killflare.com/categories/battery-and-ev-safety/): a fast-growing hazard where the products are ahead of the standards
+
+## Wildfire
+- [Wildfire protection, by zone](https://killflare.com/wildfire/): the Home Ignition Zone and what to do in each zone, from ember-resistant vents and gutters to exterior sprinklers, retardant and water
+- [Ember-Resistant Vents](https://killflare.com/categories/ember-resistant-vents/): most homes are lost to embers that get inside, not to flames
+- [Gutter Guards & Roof Protection](https://killflare.com/categories/gutter-and-roof/): gutter guards and roof protection, because a gutter full of dry needles leads embers into the attic
+- [Exterior Sprinkler Systems](https://killflare.com/categories/exterior-sprinklers/): keeping the roof, walls and the 1.5 m around a home wet when embers arrive
+- [Pumps, Hoses & Water Storage](https://killflare.com/categories/pumps-and-water/): pumps, hoses and stored water for when the hydrants go dry
+- [Defensible Space & Yard Tools](https://killflare.com/categories/defensible-space-tools/): tools for clearing the first 10 metres around a house
+- [Canada, province by province](https://killflare.com/regions/): wildfire guides for every Canadian province and territory: fire season, fuel types, recent fires, provincial programs and what to buy first
+- [Active fire map](https://killflare.com/live-map/): satellite-detected wildfire hotspots across Canada and the US from the last 24 hours, from the Canadian Wildland Fire Information System
+
+## Contractors
+- [Find the right fire protection contractor](https://killflare.com/contractors/): every kind of fire protection contractor in Canada and the US, what each does, who must use one, what to check before hiring, and verified companies by area
+- [Fire sprinkler contractors](https://killflare.com/contractors/sprinklers/): design, installation, inspection, testing and repair of sprinklers, standpipes and fire pumps
+- [Fire alarm contractors](https://killflare.com/contractors/alarms/): design, installation, inspection and repair of fire alarm systems
+- [Fire alarm monitoring stations](https://killflare.com/contractors/monitoring/): 24/7 receiving centres that take signals from a building's fire alarm panel and call the fire department
+- [Fire extinguisher service companies](https://killflare.com/contractors/extinguishers/): supply, inspection, recharging and pressure-testing of portable extinguishers
+- [Commercial kitchen fire suppression and hood cleaning contractors](https://killflare.com/contractors/kitchen/): installation and service of wet-chemical systems in commercial cooking hoods
+- [Special hazard suppression contractors](https://killflare.com/contractors/special-hazard/): engineered suppression for server rooms, electrical rooms and other spaces where water is a poor fit
+- [Fire protection engineers and code consultants](https://killflare.com/contractors/engineering/): licensed engineers who design fire protection and life-safety systems and carry out code reviews
+- [Fire safety training and fire safety plan providers](https://killflare.com/contractors/training/): extinguisher training, fire drills, fire warden training and fire safety plans
+- [Chimney sweeps and wood-heat inspectors](https://killflare.com/contractors/chimney/): chimney cleaning, liner and masonry inspection, and relining
+- [Wildfire mitigation and home-hardening specialists](https://killflare.com/contractors/wildfire/): assessments of homes in the wildland-urban interface and work to reduce ignition from embers and flames
+- [Emergency lighting and exit sign service](https://killflare.com/contractors/emergency-lighting/): installation, testing and repair of emergency lights and exit signs
+- [Firestopping and passive fire protection contractors](https://killflare.com/contractors/firestopping/): sealing openings in fire-rated walls and floors, and fire-rated joint systems
+
+## Guides
+- [The thinking behind the list](https://killflare.com/guides/): long-form guides to fire protection decisions
+- [Smoke and CO Alarms: What to Buy and What the Law Says](https://killflare.com/guides/smoke-and-co-alarms-what-the-law-says/): the evidence on what works, and the placement and CO rules for Ontario, BC, Alberta, Quebec and the US
+- [Do You Need Residential Sprinklers?](https://killflare.com/guides/do-you-need-residential-sprinklers/): the evidence for home sprinklers, the objections, and why they do nothing about wildfire
+- [Rural Water Supply: Dry Hydrants, Cisterns and What the Fire Department Needs](https://killflare.com/guides/rural-water-supply-and-dry-hydrants/): how fires are fought past the end of the water main
+- [Why Houses Burn When the Forest Doesn't](https://killflare.com/guides/why-houses-burn-when-the-forest-doesnt/): why post-fire photos show destroyed homes surrounded by green trees
+- [The Home Ignition Zone, Explained](https://killflare.com/guides/home-ignition-zone-explained/): the zones FireSmart Canada and NFPA Firewise draw around a home, what each means and what to buy for it
+- [Retrofitting an Existing House: What's Worth It](https://killflare.com/guides/wildfire-retrofit-priorities-existing-home/): 2024 costs for every component and the bundle that buys the most protection
+- [How to Build a House That Survives Wildfire](https://killflare.com/guides/building-a-house-to-survive-wildfire/): what the codes require, what the best voluntary standard adds and what the extra costs
+- [Sprinklers vs. Gel vs. Retardant: Which Active Defense Should You Buy First?](https://killflare.com/guides/sprinklers-vs-gel-vs-retardant/): how the three work, on what timelines and at what prices
+- [How Far Should Trees Be From Your House?](https://killflare.com/guides/how-far-should-trees-be-from-your-house/): the official setbacks in Canada and the US and what the research found
+- [Is There Such a Thing as a Fireproof House?](https://killflare.com/guides/is-there-such-a-thing-as-a-fireproof-house/): no; what exists instead is an ignition-resistant house
+- [Does Home Insurance Cover Wildfire?](https://killflare.com/guides/does-home-insurance-cover-wildfire/): fire is a standard peril in Canada and the US; the problems are underinsurance, evacuation cover and, in parts of the US, getting a policy at all
+
+## Optional
+- [About Killflare](https://killflare.com/about/): who runs the site, how products, systems and contractors are researched, and how the site makes money
+- [Sitemap](https://killflare.com/sitemap-index.xml): every public page
