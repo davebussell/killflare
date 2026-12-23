@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="Your company is in for review" description="Your contractor listing request reached Killflare." noindex>
+  <section class="section">
+    <div class="wrap">
+      <span class="eyebrow eyebrow--ember">Contractors</span>
+      <h1>Your company is in for review</h1>
+      <p class="lede">You asked us to list your company in the contractor directory. It isn't on the site yet.</p>
+      <h2>What happens next</h2>
+      <ol class="next">
+        <li>We read your website and check the services, areas and credentials it states. We list only what your site says.</li>
+        <li>If it fits, we add you under each type of work you do and each area you serve.</li>
+        <li>We email you if something is unclear, and when your listing is up. Listing is free and we do not sell placement.</li>
+      </ol>
+      <p class="acts"><a href="/contractors/" class="btn btn--ember">See how companies are listed</a> <a href="/guides/" class="btn btn--ghost">Read the guides</a></p>
+    </div>
+  </section>
+</Base>
+<style>
+  .lede { color: var(--ink-2); margin: 0.75rem 0 1.5rem; font-size: 1.1rem; max-width: var(--measure); }
+  .next { margin: 0.8rem 0 1.5rem; padding-left: 1.3rem; display: grid; gap: 0.7rem; max-width: var(--measure); color: var(--ink-2); }
+  .acts { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+</style>

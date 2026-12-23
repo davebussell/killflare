@@ -15,7 +15,7 @@ Portfolio-wide rules and the registry of every site live in `davebussell/portfol
 - So never push to `main` without Dave's OK for it to go live, and never deploy by upload: the next push would overwrite it.
 - On 2026-10-22 `main` was brought level with the live site: the reposition (`22bd516`, which had only reached the laptop as a git
   bundle) plus the product-note edits that an upload deploy had put live at 02:09 UTC (`32717b2`, taken from that deploy's source zip).
-- Netlify Forms: `contractor-listing` (on `/contractors/`). `installer-listing` and `alert-details` belong to retired pages.
+- Netlify Forms: `contractor-listing` (on `/contractors/`), which ends on `/thanks/contractor-listing/` (noindex, out of the sitemap; 2026-12-23). Its promised emails are written by hand. `installer-listing` and `alert-details` belong to retired pages.
 - Analytics: Netlify snippet injection adds GA4 and Clarity. Never put the tags in the source.
 - 2026-12-15: added /llms.txt (deploy `6b21d9ebc501efb62a828ffb` from `ac04442`).
 

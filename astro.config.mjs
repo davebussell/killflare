@@ -10,5 +10,5 @@ export default defineConfig({
     // Amazon Product Advertising API image hosts — used once PA-API keys are live.
     domains: ['m.media-amazon.com', 'images-na.ssl-images-amazon.com'],
   },
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/thanks/') })],
 });

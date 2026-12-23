@@ -95,7 +95,7 @@ const us = regions.filter((r) => r.country === 'US' && r.count > 0);
           <h2>Do fire protection work?</h2>
           <p>If you install, inspect or service fire protection for homes or businesses in Canada or the US, tell us and we will check your website and list you. Listing is free and we do not sell placement.</p>
         </div>
-        <form name="contractor-listing" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="lform">
+        <form name="contractor-listing" method="POST" action="/thanks/contractor-listing/" data-netlify="true" netlify-honeypot="bot-field" class="lform">
           <input type="hidden" name="form-name" value="contractor-listing" />
           <p class="hidden"><label>Leave this empty: <input name="bot-field" /></label></p>
           <label>Company name<input type="text" name="company" required /></label>

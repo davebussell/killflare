@@ -10,8 +10,9 @@ interface Props {
   description: string;
   ogType?: string;
   pillar?: string;
+  noindex?: boolean;
 }
-const { title, description, ogType = 'website', pillar } = Astro.props;
+const { title, description, ogType = 'website', pillar, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // Search results cut titles at ~60 characters: only add the brand suffix if it fits.
 const fullTitle =
@@ -65,6 +66,7 @@ const siteLd = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={metaDescription} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={metaDescription} />
