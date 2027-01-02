@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2027-01-02T15:38:41.237Z",
+  "counts": {
+    "total": 0,
+    "canada": 0,
+    "us": 0
+  },
+  "sources": {
+    "cwfis": 0,
+    "firms": 0
+  },
+  "firmsKeyPresent": false
+}
